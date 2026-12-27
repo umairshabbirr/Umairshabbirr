@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/umairshabbirr"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="mailto:umair66418@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+  <a href="mailto:umairshabbir415@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
   <a href="https://toolzify.co"><b>Toolzify</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/umairshabbirr?tab=repositories"><b>All repositories</b></a>
 </p>
