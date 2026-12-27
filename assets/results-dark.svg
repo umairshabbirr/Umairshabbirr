@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 232" role="img" aria-labelledby="t">
+<title id="t">Recall on unseen data: Cyberbullying Detection 88%, ChurnGuard 86%</title>
+<style>.b{transform-origin:32px 0;animation:w 1.4s cubic-bezier(.2,.7,.2,1) both}@keyframes w{from{transform:scaleX(0)}}@media (prefers-reduced-motion:reduce){.b{animation:none}}</style>
+<rect x=".5" y=".5" width="639" height="231" rx="10" fill="#0d1117" stroke="#30363d"/>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<text x="32" y="52" font-size="23" font-weight="600" fill="#f0f6fc">Cyberbullying Detection</text>
+<text x="32" y="76" font-size="17" fill="#9198a1">of abusive comments found (63,941 unseen comments)</text>
+<text x="608" y="72" font-size="36" font-weight="700" fill="#36bcf7" text-anchor="end">88%</text>
+<rect x="32" y="90" width="576" height="10" rx="5" fill="#21262d"/>
+<rect class="b" x="32" y="90" width="507" height="10" rx="5" fill="#36bcf7" style="animation-delay:0.0s"/>
+<text x="32" y="156" font-size="23" font-weight="600" fill="#f0f6fc">ChurnGuard</text>
+<text x="32" y="180" font-size="17" fill="#9198a1">of leaving customers caught (322 of 374, unseen)</text>
+<text x="608" y="176" font-size="36" font-weight="700" fill="#36bcf7" text-anchor="end">86%</text>
+<rect x="32" y="194" width="576" height="10" rx="5" fill="#21262d"/>
+<rect class="b" x="32" y="194" width="495" height="10" rx="5" fill="#36bcf7" style="animation-delay:0.25s"/>
+</g></svg>
