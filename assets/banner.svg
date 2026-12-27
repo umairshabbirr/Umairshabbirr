@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 316" role="img" aria-labelledby="t">
-<title id="t">Muhammad Umair: machine learning, NLP and Python</title>
+<title id="t">Muhammad Umair: machine learning, AI and Python</title>
 <style>
 .s{fill:none;stroke:#36bcf7;stroke-width:3;stroke-linecap:round;stroke-dasharray:14 200;stroke-dashoffset:14;animation:f 4.8s linear infinite}
 .n{fill:#0d1b2a;stroke:#36bcf7;stroke-width:2.5;animation:g 2.4s ease-in-out infinite}
@@ -13,5 +13,5 @@
 <circle class="n" cx="700" cy="75" r="9" style="animation-delay:0.0s"/><circle class="n" cx="700" cy="130" r="9" style="animation-delay:0.0s"/><circle class="n" cx="700" cy="185" r="9" style="animation-delay:0.0s"/><circle class="n" cx="700" cy="240" r="9" style="animation-delay:0.0s"/><circle class="n" cx="820" cy="48" r="9" style="animation-delay:0.5s"/><circle class="n" cx="820" cy="103" r="9" style="animation-delay:0.5s"/><circle class="n" cx="820" cy="158" r="9" style="animation-delay:0.5s"/><circle class="n" cx="820" cy="213" r="9" style="animation-delay:0.5s"/><circle class="n" cx="820" cy="268" r="9" style="animation-delay:0.5s"/><circle class="n" cx="940" cy="75" r="9" style="animation-delay:1.0s"/><circle class="n" cx="940" cy="130" r="9" style="animation-delay:1.0s"/><circle class="n" cx="940" cy="185" r="9" style="animation-delay:1.0s"/><circle class="n" cx="940" cy="240" r="9" style="animation-delay:1.0s"/><circle class="n" cx="1060" cy="103" r="9" style="animation-delay:1.5s"/><circle class="n" cx="1060" cy="158" r="9" style="animation-delay:1.5s"/><circle class="n" cx="1060" cy="213" r="9" style="animation-delay:1.5s"/>
 <g font-family="Segoe UI,Helvetica,Arial,sans-serif">
 <text x="72" y="150" font-size="62" font-weight="700" fill="#ffffff">Muhammad Umair</text>
-<text x="74" y="202" font-size="28" fill="#a9c1d6">Machine Learning, NLP and Python</text>
+<text x="74" y="202" font-size="28" fill="#a9c1d6">Machine Learning, AI and Python</text>
 </g></svg>
