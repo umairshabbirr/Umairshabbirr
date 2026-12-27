@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Hi, I'm Umair 👋</h1>
-<h3 align="center">BS Artificial Intelligence student building ML and NLP projects | Founder @ Toolzify</h3>
+<h3 align="center">BS Artificial Intelligence Student | Aspiring AI Engineer | Founder @ Toolzify</h3>
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+AI+Agents;Developing+Automation+Systems;Learning+LLM+Engineering;Future+AI+Engineer" alt="Typing SVG" />
 </p>
@@ -19,62 +19,33 @@
 
 ### About Me
 
-I'm studying Artificial Intelligence at The University of Faisalabad. I build machine learning projects from raw data to a tested result, and I report what each model gets wrong as well as what it gets right.
+I'm Muhammad Umair, an Artificial Intelligence student at The University of Faisalabad and the founder of **[Toolzify](https://toolzify.co)**. I work where AI engineering meets business: I like building things that solve a real problem for someone, not just exercises.
 
-I also founded **[Toolzify](https://toolzify.co)**, a digital tools and software subscription business with 100+ clients worldwide.
+Studying AI while running a business has taught me to look at both sides of the work: how a model is built and tested, and whether it is useful to the person who needs it.
 
-- 🔭 Latest project: **[Cyberbullying Detection](https://github.com/umairshabbirr/Cyberbullying-Detection)**, an NLP app that runs offline in the browser
-- 🌱 Currently learning: machine learning, LLM engineering and AI automation (n8n, OpenAI API)
-- 🎯 Goal: an AI Engineer role
+- 🎓 **Education:** BS Artificial Intelligence, The University of Faisalabad
+- 💼 **Experience:** Founder of Toolzify, a digital tools and software subscription business with 100+ clients worldwide
+- 🎯 **Goal:** to grow into an AI Engineer role while scaling Toolzify
+- 💬 **Ask me about:** Python, machine learning fundamentals, or building a business as a student
 
 ---
 
-### Featured Projects
+### What I Do
 
-Share of true cases each model found on data it had never seen (recall):
+| Area | Focus |
+|---|---|
+| **Machine Learning** | Data cleaning, classification, model comparison and evaluation |
+| **Natural Language Processing** | Text cleaning, feature extraction and text classification |
+| **Programming** | Python, C++, object-oriented programming, data structures and algorithms |
+| **Business** | Founding and running an online business with clients worldwide |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
-  <img src="assets/results-light.svg" alt="Recall on unseen data: Cyberbullying Detection 88%, ChurnGuard 86%" width="100%">
-</picture>
+---
 
-#### [Cyberbullying and Online Harassment Detection](https://github.com/umairshabbirr/Cyberbullying-Detection)
+### How I Work
 
-<a href="https://github.com/umairshabbirr/Cyberbullying-Detection"><img align="right" src="https://raw.githubusercontent.com/umairshabbirr/Cyberbullying-Detection/main/docs/images/app.png" alt="The detector marking an insulting message as likely bullying" width="40%"></a>
-
-Reads an English message, decides whether it is abusive, names the type of abuse and highlights the words behind the decision.
-
-- ROC AUC of 0.965 and F1 of 0.65 on 63,941 unseen comments
-- Found that a popular Kaggle dataset had unreliable labels, and replaced it with human-labelled data
-- Runs offline in the browser with nothing to install
-
-`Python` `NLP` `scikit-learn` `TF-IDF` `JavaScript` `pytest`
-
-<br clear="both">
-
-#### [ChurnGuard: Telecom Customer-Churn Prediction](https://github.com/umairshabbirr/ChurnGuard-Telecom-Churn-Prediction)
-
-<a href="https://github.com/umairshabbirr/ChurnGuard-Telecom-Churn-Prediction"><img align="right" src="https://raw.githubusercontent.com/umairshabbirr/ChurnGuard-Telecom-Churn-Prediction/main/docs/images/04_churn_by_contract.png" alt="Bar chart of churn rate by contract type" width="40%"></a>
-
-Ranks telecom customers by how likely they are to leave, so a retention team knows whom to contact first. A team project; I developed the pipeline, models, charts and tests.
-
-- ROC AUC of 0.926 on 1,409 unseen customers
-- Compares simple rules, a decision tree and logistic regression, and explains why the most accurate one was not chosen
-- Tests run automatically on every push
-
-`Python` `scikit-learn` `pandas` `Matplotlib` `pytest` `GitHub Actions`
-
-<br clear="both">
-
-#### More projects
-
-| Project | What it does | Built with |
-|---|---|---|
-| **[AI Personal Finance Tracker](https://github.com/umairshabbirr/AI-Personal-Finance-Tracker)** | Multi-user expense tracker that sorts spending into categories with keyword rules and warns you when you start using your savings | Python |
-| **[E-Commerce Recommendation System](https://github.com/umairshabbirr/Ecommerce-Recommendation-System)** | Suggests products by comparing purchase histories, using collaborative filtering and a hand-written linked list | C++, OOP |
-| **[Cafe Byte](https://github.com/umairshabbirr/cafe-byte)** | Café order system with billing, discounts, receipts and sales reports | Python |
-
-**Practice repositories:** [Python Fundamentals](https://github.com/umairshabbirr/Python-Fundamentals) · [DSA in C++](https://github.com/umairshabbirr/dsa-cpp) · [ML Learning Journey](https://github.com/umairshabbirr/ML-Learning-Journey)
+- **Honest results:** I test on data the model has never seen and write down its limitations.
+- **Clear documentation:** I explain what a project does, how to run it and why I made each choice.
+- **Always learning:** I'm currently learning LLM engineering and AI automation with n8n and the OpenAI API.
 
 ---
 
@@ -92,6 +63,12 @@ Ranks telecom customers by how likely they are to leave, so a retention team kno
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40"/>
 </p>
+
+---
+
+### Featured Projects
+
+[Cyberbullying Detection](https://github.com/umairshabbirr/Cyberbullying-Detection) · [ChurnGuard](https://github.com/umairshabbirr/ChurnGuard-Telecom-Churn-Prediction) · [AI Personal Finance Tracker](https://github.com/umairshabbirr/AI-Personal-Finance-Tracker) · [E-Commerce Recommendation System](https://github.com/umairshabbirr/Ecommerce-Recommendation-System) · [Cafe Byte](https://github.com/umairshabbirr/cafe-byte)
 
 ---
 
