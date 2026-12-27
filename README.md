@@ -74,4 +74,4 @@ Studying AI while running a business has taught me to look at both sides of the 
 
 ### Connect With Me
 
-Hiring for an AI/ML role, or want to work on something together? Email me at **[umair66418@gmail.com](mailto:umair66418@gmail.com)** or message me on **[LinkedIn](https://linkedin.com/in/umairshabbirr)**.
+Hiring for an AI/ML role, or want to work on something together? Email me at **[umairshabbir415@gmail.com](mailto:umairshabbir415@gmail.com)** or message me on **[LinkedIn](https://linkedin.com/in/umairshabbirr)**.
