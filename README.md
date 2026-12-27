@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Muhammad Umair: machine learning, NLP and Python" width="100%" />
+  <img src="assets/banner.svg" alt="Muhammad Umair: machine learning, AI and Python" width="100%" />
 </p>
 
 <h1 align="center">Hi, I'm Umair 👋</h1>
